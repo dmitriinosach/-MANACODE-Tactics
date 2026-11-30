@@ -1,0 +1,53 @@
+## Interface: 30300
+## Title: |cff3399ff[MANACODE]|r Tactics
+## Notes: The raid leader draws tactics on the map: curves, lines and pings for the whole raid.
+## Notes-ruRU: РЛ рисует тактику на карте: кривые, линии и пинги для всего рейда.
+## Notes-esES: El líder dibuja la táctica en el mapa: curvas, líneas y señales para toda la banda.
+## Author: Manacode
+## Version: 0.4.0
+## SavedVariables: ManaCodeTacticsDB
+## OptionalDeps: ManaCode_RaidHelper
+
+libs\manacode\keycap.lua
+libs\manacode\sizer.lua
+libs\manacode\sysopts.lua
+locale\enUS.lua
+locale\ruRU.lua
+locale\esES.lua
+locale\locale.lua
+data\maps.lua
+data\stamps.lua
+core\ticker.lua
+core\geom.lua
+core\wire.lua
+core\board.lua
+core\where.lua
+core\ground.lua
+core\net.lua
+ui\theme.lua
+ui\kitshim.lua
+libs\manacode\kit\themes.lua
+libs\manacode\kit\theme.lua
+libs\manacode\kit\font.lua
+libs\manacode\kit\anim.lua
+libs\manacode\kit\window.lua
+libs\manacode\kit\tip.lua
+libs\manacode\kit\button.lua
+libs\manacode\kit\round.lua
+libs\manacode\kit\hand.lua
+ui\lines.lua
+ui\ui.lua
+ui\glyphs.lua
+ui\stamps.lua
+ui\scene3d.lua
+ui\maphint.lua
+ui\board.lua
+ui\tab.lua
+ui\places.lua
+ui\bar.lua
+ui\minibtn.lua
+ui\options.lua
+ui\replay.lua
+ui\groundcam.lua
+ui\ground.lua
+core\main.lua
