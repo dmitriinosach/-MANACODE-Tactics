@@ -1,0 +1,11 @@
+<Bindings>
+	<Binding name="MANACODETACTICS_BOARD" header="MANACODETACTICS">
+		ManaCodeTacticsKey("board")
+	</Binding>
+	<Binding name="MANACODETACTICS_WINDOW">
+		ManaCodeTacticsKey("window")
+	</Binding>
+	<Binding name="MANACODETACTICS_GROUND">
+		ManaCodeTacticsKey("ground")
+	</Binding>
+</Bindings>
